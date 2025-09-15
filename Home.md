@@ -1,11 +1,19 @@
-Welcome to the FluidTracker wiki!
+## Welcome to the FluidTracker wiki!
 
+Our project is to create an application helping young people and their parents and carers track their daily progress towards a fluid target.
 
-We have spoken with three medical families with fluid targets. Each uses different methods currently including:
+Fluid Targets are common for children who have had kidney and liver transplants, however there may be a wide range of medical reasons why a child has to take on board a certain volume of fluid each day.
+
+Currently, there is no application to help them track their progress towards goals. We have spoken with three medical families with fluid targets. Each uses different methods currently including:
  - WhatsApp group
  - A paper based journal
  - Memory and discussion 
 
+Given how important it is for these childrens' health to track fluid we want our project to be something which will make it a little easier and beneficial to these medical families.
+
+For more information about the various users we aim to support and their goals see our Personas page.
+
+## More detail on Fluid Targets
 
 The idea of a fluid target after transplant isn’t universal across all organ types. It mainly applies where fluid balance has a direct and immediate impact on the transplanted organ’s function.
     •    Kidney transplant: Yes, fluid targets are common. The new kidney may not function fully right away, and maintaining the right fluid balance helps perfuse the graft, protect from dehydration, and avoid overload.
