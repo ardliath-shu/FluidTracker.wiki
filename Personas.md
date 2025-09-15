@@ -28,4 +28,4 @@ This could be a doctor, nurse, or dietitian who is responsible for monitoring th
 
 ### Desired Outcomes
 
- - To ensure that 
+ - To ensure that the patient has been drinking appropriately for their perscribed protocol.
