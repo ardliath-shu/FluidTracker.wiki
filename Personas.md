@@ -35,6 +35,10 @@ The child's parent or carer is responsbile for implementing the fluid target as 
  - Sometimes drinks can be forgotten or put down somewhere, started but not finished.
  - Some drinks have to be scheduled around medicines, for example fruit juices cannot be taken prior to immunosuppression.
 
+### Proposed Features
+
+You can see the proposed and implemented features to support these challenges [here](https://github.com/ardliath-shu/FluidTracker/issues?q=label%3A%22persona-carer%22).
+
 ## Medical Professional
 
 This could be a doctor, nurse, or dietitian who is responsible for monitoring the fluid target.
@@ -48,3 +52,7 @@ This could be a doctor, nurse, or dietitian who is responsible for monitoring th
  - Requires parent and carer's memories of successfully hitting fluid targets.
  - Difficulty viewing trends over time.
  - Difficulty advising on composition of fluid and distribution throughout the day.
+
+### Proposed Features
+
+You can see the proposed and implemented features to support these challenges [here](https://github.com/ardliath-shu/FluidTracker/issues?q=label%3A%22persona-professional%22).
