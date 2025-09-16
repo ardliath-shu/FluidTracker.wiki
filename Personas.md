@@ -14,6 +14,10 @@ These will vary from child to child depending on their age and abilities. Howeve
  - Challenges adding up large numbers.
  - Desire to take ownership of their own health but require a mechanism to demonstrate they are managing fluid goals themselves.
 
+### Proposed Features
+
+You can see the proposed and implemented features to support these challenges [here](https://github.com/ardliath-shu/FluidTracker/issues?q=label%3A%22persona-patient%22).
+
 ## Parent or Carer
 
 The child's parent or carer is responsbile for implementing the fluid target as given by the hospital. As a result we want to equip them with the tools needed to track fluid and ensure the target is met each day.
