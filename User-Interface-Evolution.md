@@ -37,3 +37,10 @@
 ## Improved Implementation
 
 <img width="300" height="372" alt="improved-ui" src="https://github.com/user-attachments/assets/e7e6df29-0731-452a-a74f-505117d6a7f1" />
+
+***
+
+## Further Improvements from User Feedback
+
+
+<img width="300" height="505" alt="updated-ui-from-feedback" src="https://github.com/user-attachments/assets/e881bf40-c02a-4e81-ae4c-bd17de8de99c" />
